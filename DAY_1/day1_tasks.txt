@@ -1,0 +1,7 @@
+DAY-1 OF MY WORKSHOP
+In day1  sir give us basics about cloud computing,linux,windows and types of clouds.
+i got to know about wht is cto,flavours of linux,about aws cloud, GCP.
+sir explained about waterfall model,agile process 
+i learned about organizations,wht is deVops 
+i also learned about cloud roles job and devops tools
+
